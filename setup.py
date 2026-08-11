@@ -1,11 +1,11 @@
+from pathlib import Path
 import os
-from distutils.util import convert_path
 
 from setuptools import find_packages, setup
 
 # read meta-data of the project
 meta = {}
-meta_path = convert_path("sentsplit/meta_data.py")
+meta_path = Path(__file__).parent / "sentsplit" / "meta_data.py"
 with open(meta_path) as meta_file:
     exec(meta_file.read(), meta)
 
